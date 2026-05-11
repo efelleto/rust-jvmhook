@@ -1,4 +1,4 @@
-# mongoose-client
+# Rust JVMHook
 
 A Minecraft DLL hook written in Rust. Injects into a running Minecraft process, attaches to the JVM via JNI, resolves obfuscated class/field/method names using embedded MCP mappings, and executes game-level logic, all without modding APIs or game restarts.
 
