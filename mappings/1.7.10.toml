@@ -1,0 +1,18 @@
+# Minecraft 1.7.10 obfuscation mappings
+# Generated from MCP (http://www.modcoderpack.com/)
+
+[classes]
+Minecraft      = "bao"
+EntityPlayerSP = "blk"
+
+[fields.Minecraft]
+thePlayer = "h"
+
+[fields.EntityLivingBase]
+moveForward = "be"
+
+[methods.Minecraft]
+getInstance  = { name = "B", sig = "()Lbao;" }
+
+[methods.EntityLivingBase]
+setSprinting = { name = "c", sig = "(Z)V" }

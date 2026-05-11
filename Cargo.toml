@@ -1,0 +1,27 @@
+[package]
+name = "mongoose-client"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "mapper"
+path = "src/bin/mapper.rs"
+
+[dependencies]
+jni = { version = "0.21", default-features = false }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_System_SystemServices",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Console",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+]

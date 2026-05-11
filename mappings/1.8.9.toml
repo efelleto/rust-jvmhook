@@ -1,0 +1,18 @@
+# Minecraft 1.8.9 obfuscation mappings
+# Generated from MCP-919 (https://github.com/Marcelektro/MCP-919)
+
+[classes]
+Minecraft      = "ave"
+EntityPlayerSP = "bew"
+
+[fields.Minecraft]
+thePlayer = "h"
+
+[fields.EntityLivingBase]
+moveForward = "ba"
+
+[methods.Minecraft]
+getInstance  = { name = "A", sig = "()Lave;" }
+
+[methods.EntityLivingBase]
+setSprinting = { name = "d", sig = "(Z)V" }
